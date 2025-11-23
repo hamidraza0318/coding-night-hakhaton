@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <div id="app">
+
+        <!-- Login Page -->
+        <div id="login-page" class="page">
+            <h2>Login</h2>
+            <form id="login-form">
+                <input type="text" required id="login-username" placeholder="Username">
+                <input type="password" required id="login-password" placeholder="Password">
+                <button type="submit">Login</button>
+            </form>
+            <p>Don't have an account? <a href="#" id="show-signup">Sign Up</a></p>
+        </div>
+
+        <!-- Signup Page -->
+        <div id="signup-page" class="page hidden">
+            <h2>Sign Up</h2>
+            <form id="signup-form">
+                <input type="text" required id="signup-username" placeholder="Username">
+                <input type="password" required id="signup-password" placeholder="Password">
+                <button type="submit">Sign Up</button>
+            </form>
+            <p>Already have an account? <a href="#" id="show-login">Login</a></p>
+        </div>
+
+        <!-- ui/ux  -->
+        <div id="dashboard-page" class="hidden">
+
+            <!-- Navbar -->
+            <div class="Nav">
+                <div class="title">
+
+                </div>
+
+                <div class="logo">
+                    <img src="./assets (1)/asset 1.png" alt="">
+                </div>
+                <!-- Top Navigation -->
+                <nav class="navbar">
+                    <h2>social app</h2>
+                    <button class="th-cng" id="thm-chngr">dark</button>
+
+                    <div class="nav-btns">
+                        <span id="logged-in-user" style="color:white;font-weight:bold;"></span>
+                        <button class="logout-btn" id="logout-btn">Logout</button>
+                    </div>
+            </div>
+
+            </nav>
+
+            <!-- Stories -->
+            <div class="stories" id="stories"></div>
+
+            <!-- Create Post Section -->
+            <div class="create-post">
+                <input type="file" id="imageInput" accept="image/*">
+                <input type="text" id="captionInput" placeholder="Write a caption...">
+                <button id="postBtn">Post</button>
+            </div>
+
+            <!-- Feed -->
+            <h1 class="section-title">your profile</h1>
+            <div id="feed"></div>
+
+            <!-- Profile -->
+            <h2 class="section-title"></h2>
+            <div class="profile">
+                <img src="./user-2.jpg" class="profile-img">
+                <h3 id="username">sameer</h3>
+                <h3 id="username">Guest User</h3>
+                <p><b>Followers:</b> <span id="followersCount">0</span></p>
+                <p><b>Following:</b> <span id="followingCount">0</span></p>
+
+            </div>
+
+
+
+
+
+
+
+
+
+
+
+            <script src="app.js"></script>
+</body>
+
+</html>
